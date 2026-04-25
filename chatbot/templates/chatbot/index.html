@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TTSET Chatbot</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'chatbot/css/style.css' %}">
+</head>
+<body>
+    <div class="chatbot-container">
+        <div class="chatbot-header">
+            <h1>TTSET Chatbot</h1>
+            <p>How can we help you?</p>
+        </div>
+        <div class="chatbot-messages" id="chatMessages">
+            <div class="message bot-message">
+                <p>Hello! I'm here to help. What can I do for you?</p>
+            </div>
+        </div>
+        <div class="chatbot-input-area">
+            <form id="chatForm" onsubmit="sendMessage(event)">
+                <input 
+                    type="text" 
+                    id="userInput" 
+                    placeholder="Type your message..." 
+                    required
+                >
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </div>
+    <script src="{% static 'chatbot/js/chatbot.js' %}"></script>
+</body>
+</html>
